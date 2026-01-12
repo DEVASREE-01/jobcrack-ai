@@ -1,0 +1,211 @@
+/* src/pages/practice/PracticePage.css */
+
+/* Root scope for the practice page */
+.practice-page-root {
+  --primary-color: #1890ff;
+  --text-color: #2d3748;
+  --text-secondary: #4a5568;
+  --border-color: #e2e8f0;
+  --card-bg: #ffffff;
+  --page-bg: #f0f2f5;
+}
+
+/* Base layout */
+.practice-page-root .practice-layout {
+  background: var(--page-bg);
+  min-height: 100vh;
+}
+
+.practice-page-root .practice-content {
+  padding: 24px;
+}
+
+.practice-page-root .practice-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Header */
+.practice-page-root .practice-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.practice-page-root .practice-title {
+  font-size: 2.5rem;
+  color: var(--primary-color);
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.practice-page-root .header-icon {
+  font-size: 2rem;
+  color: var(--primary-color);
+}
+
+.practice-page-root .practice-subtitle {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Tabs */
+.practice-page-root .practice-tabs .ant-tabs-nav {
+  margin-bottom: 24px;
+}
+
+.practice-page-root .tab-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1rem;
+}
+
+/* Content */
+.practice-page-root .practice-card {
+  background: var(--card-bg);
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 24px;
+  border: 1px solid var(--border-color);
+}
+
+/* Question Preview */
+.practice-page-root .question-preview {
+  margin-bottom: 32px;
+}
+
+.practice-page-root .preview-title {
+  color: var(--text-color);
+  margin-bottom: 16px !important;
+  font-size: 1.25rem;
+}
+
+.practice-page-root .sample-question-card {
+  background: #f8fafc;
+  border-left: 4px solid var(--primary-color);
+  border-radius: 4px;
+  margin-bottom: 12px;
+  padding: 16px;
+}
+
+.practice-page-root .sample-question {
+  font-size: 1.1rem;
+  color: var(--text-color);
+  margin: 0;
+}
+
+.practice-page-root .preview-note {
+  display: block;
+  color: var(--text-secondary);
+  font-style: italic;
+  margin-top: 8px;
+}
+
+/* Actions */
+.practice-page-root .practice-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  margin: 32px 0;
+}
+
+.practice-page-root .start-practice-btn {
+  height: 48px;
+  padding: 0 32px;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: var(--primary-color);
+  border: none;
+}
+
+.practice-page-root .start-practice-btn:hover {
+  background-color: #40a9ff;
+}
+
+/* Features */
+.practice-page-root .practice-features {
+  margin-top: 48px;
+}
+
+.practice-page-root .features-title {
+  text-align: center;
+  color: var(--text-color);
+  margin-bottom: 24px !important;
+}
+
+.practice-page-root .features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+  margin-top: 16px;
+}
+
+.practice-page-root .feature-card {
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 24px;
+  transition: all 0.3s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.practice-page-root .feature-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  border-color: #cbd5e0;
+}
+
+.practice-page-root .feature-icon {
+  font-size: 2.5rem;
+  color: var(--primary-color);
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  background: #e6f7ff;
+  border-radius: 50%;
+}
+
+.practice-page-root .feature-title {
+  color: var(--text-color);
+  margin-bottom: 12px !important;
+  font-size: 1.25rem;
+}
+
+.practice-page-root .feature-description {
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .practice-page-root .practice-content {
+    padding: 16px;
+  }
+  
+  .practice-page-root .practice-title {
+    font-size: 2rem;
+  }
+  
+  .practice-page-root .features-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .practice-page-root .feature-card {
+    padding: 20px;
+  }
+}
